@@ -1,0 +1,35 @@
+{
+  "name": "delta-qa-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "test:home": "playwright test tests/Home.test.js --project=chromium",
+    "test:product": "playwright test tests/ProductDetails.test.js --project=chromium",
+    "test:cart": "playwright test tests/Cart.test.js --project=chromium",
+    "test:checkout": "playwright test tests/Checkout.test.js --project=chromium",
+    "test:login": "playwright test tests/Login.test.js --project=chromium",
+    "test:register": "playwright test tests/Register.test.js --project=chromium",
+    "test:contact": "playwright test tests/Contact.test.js --project=chromium",
+    "test:request": "playwright test tests/Request.test.js --project=chromium",
+    "test:deals": "playwright test tests/Deals.test.js --project=chromium",
+    "test:header": "playwright test tests/HeaderFooter.test.js --project=chromium",
+    "test:e2e": "playwright test tests/EndToEnd.test.js --project=chromium",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.16.0"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
