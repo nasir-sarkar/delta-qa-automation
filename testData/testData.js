@@ -91,4 +91,28 @@ const productData = [
     { id: "half-zip-fleece", name: "Delta Half-Zip Fleece", price: "$70.00" }
 ];
 
-export {searchData, filterData, productData};
+const invalidLoginData = [
+    {
+        title: "empty email and password",
+        email: "",
+        password: "",
+        emailError: "Enter an email address.",
+        passwordError: "Enter your password."
+    },
+    {
+        title: "wrong email format",
+        email: "demo",
+        password: "Demo1234",
+        emailError: "Enter an email address, like alex@example.com.",
+        passwordError: ""
+    },
+    {
+        title: "wrong password",
+        email: "demo@gooddeal.test",
+        password: "Wrong1234",
+        emailError: "",
+        passwordError: "The email or the password is wrong. Check them, or create an account."
+    }
+];
+
+export {searchData, filterData, productData, invalidLoginData};
