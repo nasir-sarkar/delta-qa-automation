@@ -115,4 +115,6 @@ const invalidLoginData = [
     }
 ];
 
-export {searchData, filterData, productData, invalidLoginData};
+const invalidPasswordData = ["abc12", "abcdefgh1", "Abcdefgh"];
+
+export {searchData, filterData, productData, invalidLoginData, invalidPasswordData};
