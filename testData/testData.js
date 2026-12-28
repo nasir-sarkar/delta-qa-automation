@@ -91,6 +91,28 @@ const productData = [
     { id: "half-zip-fleece", name: "Delta Half-Zip Fleece", price: "$70.00" }
 ];
 
+const shippingData = {
+    email: "tester@example.com",
+    fullName: "Nasir Sarkar",
+    address: "House 10, Road 5",
+    city: "Dhaka",
+    postalCode: "1207"
+};
+
+const billingData = {
+    address: "House 20, Road 8",
+    city: "Chattogram",
+    postalCode: "4000"
+};
+
+const cardData = {
+    cardName: "Nasir Sarkar",
+    cardNumber: "4242 4242 4242 4242",
+    declinedNumber: "4000 0000 0000 0002",
+    expiry: "12 / 30",
+    cvc: "123"
+};
+
 const invalidLoginData = [
     {
         title: "empty email and password",
@@ -117,4 +139,4 @@ const invalidLoginData = [
 
 const invalidPasswordData = ["abc12", "abcdefgh1", "Abcdefgh"];
 
-export {searchData, filterData, productData, invalidLoginData, invalidPasswordData};
+export {searchData, filterData, productData, shippingData, billingData, cardData, invalidLoginData, invalidPasswordData};
