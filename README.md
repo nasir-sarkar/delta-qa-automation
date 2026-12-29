@@ -1,4 +1,4 @@
-# Delta-QA Test Automation
+# GoodDeal-QA Test Automation
 
 Automated UI tests for the [Delta-QA](https://delta-qa.com/playground/) demo store (GoodDeal), built with Playwright and JavaScript using the Page Object Model.
 
